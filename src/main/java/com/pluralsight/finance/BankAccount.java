@@ -1,6 +1,6 @@
 package com.pluralsight.finance;
 
-public class BankAccount {
+public class BankAccount implements Valuable {
 
     private String accountNumber;
     private double balance;
@@ -18,4 +18,8 @@ public class BankAccount {
         balance -= amount;
     }
 
+    @Override
+    public double getValue() {
+        return balance;
+    }
 }
